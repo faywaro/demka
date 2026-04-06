@@ -1,0 +1,53 @@
+<Application x:Class="ShoeStoreWPF.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="Views/LoginWindow.xaml">
+    <Application.Resources>
+
+        <!-- ══ ГЛОБАЛЬНЫЕ СТИЛИ КНОПОК ══════════════════════════════════════
+             Описываем ОДИН раз здесь — применяем везде через Style="{StaticResource ...}"
+             Вместо того чтобы писать Background/Foreground/BorderThickness в каждом окне -->
+
+        <!-- Синяя кнопка — основное действие (Войти, Сохранить) -->
+        <Style x:Key="BtnPrimary" TargetType="Button">
+            <Setter Property="Background"       Value="#2E86AB"/>
+            <Setter Property="Foreground"       Value="White"/>
+            <Setter Property="BorderThickness"  Value="0"/>
+            <Setter Property="Cursor"           Value="Hand"/>
+            <Setter Property="FontSize"         Value="13"/>
+            <Setter Property="Padding"          Value="12,6"/>
+        </Style>
+
+        <!-- Зелёная кнопка — добавление, сохранение -->
+        <Style x:Key="BtnSuccess" TargetType="Button">
+            <Setter Property="Background"       Value="#2E8B57"/>
+            <Setter Property="Foreground"       Value="White"/>
+            <Setter Property="BorderThickness"  Value="0"/>
+            <Setter Property="Cursor"           Value="Hand"/>
+            <Setter Property="FontSize"         Value="13"/>
+            <Setter Property="Padding"          Value="12,6"/>
+        </Style>
+
+        <!-- Красная кнопка — удаление, опасные действия -->
+        <Style x:Key="BtnDanger" TargetType="Button">
+            <Setter Property="Background"       Value="#B22222"/>
+            <Setter Property="Foreground"       Value="White"/>
+            <Setter Property="BorderThickness"  Value="0"/>
+            <Setter Property="Cursor"           Value="Hand"/>
+            <Setter Property="FontSize"         Value="13"/>
+            <Setter Property="Padding"          Value="12,6"/>
+        </Style>
+
+        <!-- Серая кнопка — второстепенные действия (Отмена, Гость) -->
+        <Style x:Key="BtnSecondary" TargetType="Button">
+            <Setter Property="Background"       Value="#F0F0F0"/>
+            <Setter Property="Foreground"       Value="#444"/>
+            <Setter Property="BorderThickness"  Value="1"/>
+            <Setter Property="BorderBrush"      Value="#CCC"/>
+            <Setter Property="Cursor"           Value="Hand"/>
+            <Setter Property="FontSize"         Value="13"/>
+            <Setter Property="Padding"          Value="12,6"/>
+        </Style>
+
+    </Application.Resources>
+</Application>
